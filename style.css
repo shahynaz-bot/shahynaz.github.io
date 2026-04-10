@@ -1,0 +1,128 @@
+body{
+   background: hsl(330, 18%, 93%);
+}
+h1{
+    color: hsl(336, 41%, 56%);
+    text-align: center;
+}
+h2{
+    color: hsl(336, 63%, 32%);
+    text-align: center;
+}
+h3{
+    color: hsl(336, 85%, 16%);
+    text-align: center;
+}
+h4{
+   color: hsl(336, 85%, 16%);
+   background-color: #edcfdb;
+}
+h5{
+    color: hsl(336, 85%, 16%);
+    text-align: center;
+}
+footer{
+    background-color: hsl(335, 61%, 83%);
+}
+table{
+    width: 650px;
+    height: 200px;
+}
+a{
+    color: hsl(335, 91%, 13%);
+}
+nav a:hover{
+    text-decoration: underline;
+    color: #cf3379;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+}
+
+form{
+    color: hsl(336, 94%, 12%);
+    margin: 20px;
+}
+input, select{
+    display:block;
+    padding:9px;
+}
+nav ul li{
+display:inline;
+margin:10px;
+}
+
+nav ul li a{
+color:hsl(335, 91%, 13%);
+font-weight:bold;
+}
+nav{
+    background-color: hsl(336, 52%, 80%);
+    height: 20px;
+    text-align: center;
+}
+button {
+  display: block;
+  margin: 13px auto;
+  color: hsl(334, 81%, 21%);
+  background-color: hsl(336, 65%, 79%);
+}
+.submit-btn {
+    background-color: hsl(334, 35%, 50%);
+    color: rgb(243, 239, 239);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    
+}
+.submit-btn:hover {
+    background-color: hsl(335, 41%, 61%); 
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 15px hsl(335, 87%, 9%);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  height: 200%;
+}
+pre{
+    font-style: italic;
+    padding: 10px;
+    text-align: center;
+    color: hsl(335, 83%, 18%)
+}
+.submit-btn:active {
+    transform: translateY(0);
+}
+th,td{
+    border: 1.5px solid #bc2856;
+    padding: 13px;
+    text-align: center;
+}
+th {
+    background-color: #e48cac; /
+    color: white;
+}
+tr:hover {
+    background-color: #f9c6da;
+    transition: background-color 0.3s ease;
+}
+.site-description {
+    font-size: 1.2rem;
+    color: #690433;
+    transition: color 0.3s ease;
+}
+img{
+    height: 400px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%; 
+}
+
+
